@@ -1,0 +1,17 @@
+{
+ "name": "wslb_spear",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above majority vote",
+ "metric": "test accuracy (binary)",
+ "value": 0.6937,
+ "chance": 0.7272,
+ "first10_loss": 0.80561,
+ "last10_loss": 0.52776,
+ "gpu_h": 0.001,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 07:34",
+ "notes": "SPEAR joint learning (Maheshwari et al. 2021, JL): feature model f (MLP) + differentiable graphical model (per-LF agree / disagree log-potentials, class prior), trained jointly: CE of both on the dev crops + symmetric KL between them on the unlabelled crops + LF quality guide (precision >= 0.6 prior as an L2 pull on the potentials); 7333 unlabelled / 1851 test crops; given LFs: coverage 0.47, accuracies 0.44-0.81; feature model on the PCA features, dev crops used as the labelled set; seed 777"
+}
